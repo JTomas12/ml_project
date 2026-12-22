@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="365" viewBox="0 0 920 365">
+<rect width="920" height="365" rx="14" fill="#101f33"/>
+<g font-family="Arial,sans-serif" fill="#f3f6fa">
+<text x="35" y="42" font-size="26" fill="#f3f6fa" text-anchor="start">Playoff qualifiers correctly identified</text>
+<text x="35" y="71" font-size="16" fill="#bed0e1" text-anchor="start">Eight spots per season   /   Historical team benchmark</text>
+<text x="642" y="36" font-size="17" fill="#92b7d6" text-anchor="start">Previous win rate   41/64</text>
+<text x="642" y="69" font-size="17" fill="#ffb65c" text-anchor="start">Logistic regression   44/64</text>
+<path d="M60 304H885" stroke="#30455b"/>
+<text x="40" y="309" font-size="14" fill="#bed0e1" text-anchor="middle">0</text>
+<path d="M60 258H885" stroke="#30455b"/>
+<text x="40" y="263" font-size="14" fill="#bed0e1" text-anchor="middle">2</text>
+<path d="M60 212H885" stroke="#30455b"/>
+<text x="40" y="217" font-size="14" fill="#bed0e1" text-anchor="middle">4</text>
+<path d="M60 166H885" stroke="#30455b"/>
+<text x="40" y="171" font-size="14" fill="#bed0e1" text-anchor="middle">6</text>
+<path d="M60 120H885" stroke="#30455b"/>
+<text x="40" y="125" font-size="14" fill="#bed0e1" text-anchor="middle">8</text>
+<text x="110" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 3</text>
+<rect x="78" y="189" width="30" height="115" rx="2" fill="#92b7d6"/>
+<text x="93" y="182" font-size="15" fill="#92b7d6" text-anchor="middle">5</text>
+<rect x="112" y="189" width="30" height="115" rx="2" fill="#ffb65c"/>
+<text x="127" y="182" font-size="15" fill="#ffb65c" text-anchor="middle">5</text>
+<text x="213" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 4</text>
+<rect x="181" y="235" width="30" height="69" rx="2" fill="#92b7d6"/>
+<text x="196" y="228" font-size="15" fill="#92b7d6" text-anchor="middle">3</text>
+<rect x="215" y="189" width="30" height="115" rx="2" fill="#ffb65c"/>
+<text x="230" y="182" font-size="15" fill="#ffb65c" text-anchor="middle">5</text>
+<text x="316" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 5</text>
+<rect x="284" y="189" width="30" height="115" rx="2" fill="#92b7d6"/>
+<text x="299" y="182" font-size="15" fill="#92b7d6" text-anchor="middle">5</text>
+<rect x="318" y="166" width="30" height="138" rx="2" fill="#ffb65c"/>
+<text x="333" y="159" font-size="15" fill="#ffb65c" text-anchor="middle">6</text>
+<text x="419" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 6</text>
+<rect x="387" y="166" width="30" height="138" rx="2" fill="#92b7d6"/>
+<text x="402" y="159" font-size="15" fill="#92b7d6" text-anchor="middle">6</text>
+<rect x="421" y="166" width="30" height="138" rx="2" fill="#ffb65c"/>
+<text x="436" y="159" font-size="15" fill="#ffb65c" text-anchor="middle">6</text>
+<text x="522" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 7</text>
+<rect x="490" y="166" width="30" height="138" rx="2" fill="#92b7d6"/>
+<text x="505" y="159" font-size="15" fill="#92b7d6" text-anchor="middle">6</text>
+<rect x="524" y="166" width="30" height="138" rx="2" fill="#ffb65c"/>
+<text x="539" y="159" font-size="15" fill="#ffb65c" text-anchor="middle">6</text>
+<text x="625" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 8</text>
+<rect x="593" y="189" width="30" height="115" rx="2" fill="#92b7d6"/>
+<text x="608" y="182" font-size="15" fill="#92b7d6" text-anchor="middle">5</text>
+<rect x="627" y="166" width="30" height="138" rx="2" fill="#ffb65c"/>
+<text x="642" y="159" font-size="15" fill="#ffb65c" text-anchor="middle">6</text>
+<text x="728" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 9</text>
+<rect x="696" y="166" width="30" height="138" rx="2" fill="#92b7d6"/>
+<text x="711" y="159" font-size="15" fill="#92b7d6" text-anchor="middle">6</text>
+<rect x="730" y="189" width="30" height="115" rx="2" fill="#ffb65c"/>
+<text x="745" y="182" font-size="15" fill="#ffb65c" text-anchor="middle">5</text>
+<text x="831" y="335" font-size="15" fill="#bed0e1" text-anchor="middle">Season 10</text>
+<rect x="799" y="189" width="30" height="115" rx="2" fill="#92b7d6"/>
+<text x="814" y="182" font-size="15" fill="#92b7d6" text-anchor="middle">5</text>
+<rect x="833" y="189" width="30" height="115" rx="2" fill="#ffb65c"/>
+<text x="848" y="182" font-size="15" fill="#ffb65c" text-anchor="middle">5</text>
+</g></svg>
